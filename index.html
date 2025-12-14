@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta-charset="UTF-8">
+		<title>My Cats</title>
+		<link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	</head>
+	<body>
+        <div id="grid-container">
+            <div id="header">My Cats</div>
+            <div id="sidebar">
+                <div id="flex-container">
+                                <div class="img">
+                        <img src="cats/kitty1.jpg" alt="Kitty" width="100%">
+                    </div>
+                    <div class="img">
+                        <img src="cats/scrimblo1.JPG" alt="Scrimblo" width="100%">
+                    </div>
+                    <div class="img">
+                        <img src="cats/binx1.jpg" alt="Binx" width="100%">
+                    </div>
+                    <div class="img">
+                        <img src="cats/weasley1.jpg" alt="Weasley" width="100%">
+                    </div>
+                </div>
+            </div>
+            <div id="content-1">
+                <p> My cats are a wonderful bunch who are fuzzy, playful and a joy to have around. All four of them have unique personalities. Although they don't always get along, they are one big family.</p>
+            </div>
+            <div id="content-2">You can learn more about all of my cats in the following pages. Hope you love getting to know them!</div>
+            <div id="content-3">
+                <ul>
+                    <li>
+                        <a href="kitty.html"> Kitty </a>
+                    </li>
+                    <li>
+                        <a href="scrimblo.html"> Scrimblo </a>
+                    </li>
+                    <li>
+                        <a href="binx.html"> Binx</a>
+                    </li>
+                    <li>
+                        <a href="weasley.html"> Weasley </a>
+                    </li>
+                </ul>
+                
+            </div>
+            <div id="footer">
+                <br>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#contactForm">
+                Contact
+            </button>
+            <div class="modal fade" id="contactForm" tabindex="-1" role="dialog" aria-labelledby="contactForm" aria-hidden="true">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="contactForm">Contact Form</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                       <form class="form-horizontal" action="/action_page.php">
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" for="email">Email:</label>
+                                <div class="col-sm-10">
+                                <input type="email" class="form-control" id="email" placeholder="Enter email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" for="phone">Phone:</label>
+                                <div class="col-sm-10">
+                                <input type="phone" class="form-control" id="pwd" placeholder="Enter phone number">
+                                </div>
+                            </div>
+                            </form> 
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Submit</button>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

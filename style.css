@@ -1,0 +1,124 @@
+#grid-container {
+   display: grid;
+   grid-template-columns: 20% auto auto;
+   grid-template-rows: 20% auto auto 20%;
+}
+#grid-container > div {
+   text-align: center;
+    border: 3px solid white;
+    padding: 50px;
+
+}
+#header {
+    grid-column: 1/4;
+}
+
+#sidebar {
+    grid-area: 2 / 1 / 4 / 2;
+    margin: 2px;
+}
+#flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin: 1px;
+    padding: 1px;
+}
+.img img{
+    border-radius: 5%;
+}
+.img img:hover {
+    transform: scale(1.05);
+}
+#content-1 {
+    background: rgb(247, 188, 247);
+    color: rgb(48, 46, 46);
+    font-family: Helvetica, sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    vertical-align: middle;
+    grid-area: 2 / 2 / 3 / 4;
+}
+#content-1:hover {
+    background: rgb(247, 180, 247);
+    transform: scale(1.01)
+}
+#content-2 {
+    background: rgb(247, 188, 247);
+    color: rgb(32, 30, 30);
+    font-family: Helvetica, sans-serif;
+    font-size: 3rem;
+    grid-area: 3 / 2 / 4 / 3;
+}
+#content-3 {
+    background: rgb(247, 188, 247);
+    color: rgb(32, 30, 30);
+    font-family: Helvetica, sans-serif;
+    font-size: 3rem;
+    grid-area: 3 / 3 / 4 / 4;
+}
+#footer {    
+    background: plum;
+    grid-area: 4/1/5/4;
+}
+a:link {
+    color: rgb(32, 30, 30);
+}
+a:visited {
+    color: purple;
+}
+a:hover {
+    color:black;
+}
+a:active {
+    color: black;
+    text-shadow:rgb(32, 30, 30);
+}
+#header, #header1, #header2, #header3 {
+    background: plum;
+    background-image: linear-gradient(plum, rgb(247, 180, 247));
+    color: whitesmoke;
+    font-family: Helvetica, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    font-size:  5rem;
+    vertical-align: middle;
+    }
+#header1 {
+    text-align: left;
+}
+#header2 {
+    text-align: center;
+}
+#description {
+    background: rgb(247, 188, 247);
+    color: rgb(48, 46, 46);
+    font-family: Helvetica, sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    vertical-align: middle;
+    animation-name: colorDescription;
+    animation-duration: 4s;
+    height: 500px;
+    border-radius: 5px; 
+    transition: top ease 4s;
+}
+#description:hover {
+    top: 20px;
+}
+#picture {
+    border-radius: 5%;
+}
+#footer2 {    
+    background: plum;
+    text-align: center;
+    vertical-align: center;
+    height: 100px;
+}
+
+/* animations */
+
+@keyframes moveDescription {
+    from {background: rgb(247, 188, 247);}
+    to {background: rgb(247, 180, 247);}
+}
